@@ -8,6 +8,8 @@ A six-wheel rover designed in Autodesk Fusion. A rocker-bogie suspension and mec
 
 [Complete Fusion assembly](CAD/Complete%20Assembly/GUJCOST%20Rover%20Design%20Proposal.f3z) · [STEP assembly](CAD/Complete%20Assembly/GUJCOST%20Rover%20Design%20Proposal.step) · [Hardware list](Bill%20of%20Materials/Mechanical_Hardware_Requirements.xlsx)
 
+[3D printing and quantities](#3d-printing)
+
 ## Dimensions
 
 | Measurement | Dimension | Drawing |
@@ -128,6 +130,32 @@ During a turn, the front and rear wheels steer in opposite directions. The insid
 3. Browse [CAD/Components](CAD/Components) for 228 individual STEP exports arranged by Fusion assembly. Files ending in `- body.step` contain the parent component’s own geometry without its children.
 
 The export count includes assemblies and individual parts. Use the [mechanical hardware workbook](Bill%20of%20Materials/Mechanical_Hardware_Requirements.xlsx) for fastener quantities and locations.
+
+## 3D printing
+
+For one rover, print **30 pieces from [29 STL files](3D%20Printing%20Files)**. Print two copies of the **Coupler to Differential Connector** and one copy of every other file. The links below open each STL on GitHub.
+
+| Part | STL files by position | Pieces per rover |
+| --- | --- | ---: |
+| Bogie Joint | [Left](3D%20Printing%20Files/Bogie%20Joint%20%28Left%29.stl) · [Right](3D%20Printing%20Files/Bogie%20Joint%20%28Right%29%20.stl) | 2 |
+| Coupler to Bogie Connector | [Left](3D%20Printing%20Files/Coupler%20to%20Bogie%20Connector%20%28Left%29.stl) · [Right](3D%20Printing%20Files/Coupler%20to%20Bogie%20Connector%20%28Right%29.stl) | 2 |
+| Coupler to Chassis Joint | [Left](3D%20Printing%20Files/Coupler%20to%20Chassis%20Joint%20%28Left%29.stl) · [Right](3D%20Printing%20Files/Coupler%20to%20Chassis%20Joint%20%28Right%29.stl) | 2 |
+| Rocker Bogie to Chassis Connector | [Left](3D%20Printing%20Files/Rocker%20Bogie%20to%20Chassis%20Connector%20%28Left%29%20.stl) · [Right](3D%20Printing%20Files/Rocker%20Bogie%20to%20Chassis%20Connector%20%28Right%29.stl) | 2 |
+| Rocker Coupler | [Left](3D%20Printing%20Files/Rocker%20Coupler%20%28Left%29.stl) · [Right](3D%20Printing%20Files/Rocker%20Coupler%20%28Right%29.stl) | 2 |
+| Rocker Servo Mount | [Front Left](3D%20Printing%20Files/Rocker%20Servo%20Mount%20%28Front%20Left%29.stl) · [Front Right](3D%20Printing%20Files/Rocker%20Servo%20Mount%20%28Front%20Right%29.stl) · [Back Left](3D%20Printing%20Files/Rocker%20Servo%20Mount%20%28Back%20Left%29%20.stl) · [Back Right](3D%20Printing%20Files/Rocker%20Servo%20Mount%20%28Back%20Right%29%20.stl) | 4 |
+| Servo Mount to Motor Mount | [Front Left](3D%20Printing%20Files/Servo%20Mount%20to%20Motor%20Mount%20%28Front%20Left%29.stl) · [Front Right](3D%20Printing%20Files/Servo%20Mount%20to%20Motor%20Mount%20%28Front%20Right%29.stl) · [Back Left](3D%20Printing%20Files/Servo%20Mount%20to%20Motor%20Mount%20%28Back%20Left%29.stl) · [Back Right](3D%20Printing%20Files/Servo%20Mount%20to%20Motor%20Mount%20%28Back%20Right%29.stl) | 4 |
+| Motor Mount | [Front Left](3D%20Printing%20Files/Motor%20Mount%20%28Front%20Left%29.stl) · [Front Right](3D%20Printing%20Files/Motor%20Mount%20%28Front%20Right%29.stl) · [Back Left](3D%20Printing%20Files/Motor%20Mount%20%28Back%20Left%29.stl) · [Back Right](3D%20Printing%20Files/Motor%20Mount%20%28Back%20Right%29.stl) | 4 |
+| Middle Motor Mount | [Left](3D%20Printing%20Files/Middle%20Motor%20Mount%20%28Left%29.stl) · [Right](3D%20Printing%20Files/Middle%20Motor%20Mount%20%28Right%29.stl) | 2 |
+| Coupler to Differential Connector | [STL](3D%20Printing%20Files/Coupler%20to%20Differential%20Connector.stl) | 2 |
+| Differential Beam Center Block | [STL](3D%20Printing%20Files/Differential%20Beam%20Center%20Block.stl) | 1 |
+| Differential Beam Side Block | [Left](3D%20Printing%20Files/Differential%20Beam%20Side%20Block%20%28Left%29.stl) · [Right](3D%20Printing%20Files/Differential%20Beam%20Side%20Block%20%28Right%29.stl) | 2 |
+| Differential Joint | [STL](3D%20Printing%20Files/Differential%20Joint.stl) | 1 |
+
+### Before slicing
+
+- Import at 100% scale in millimetres. The Coupler to Differential Connector should measure **29 × 50 × 25 mm** in its exported orientation.
+- Keep the position labels during assembly. The front and back servo-to-motor connectors share a mesh on each side. Use two left and two right in total.
+- Check bearing seats and fastener holes on a test print before producing the full set. The mesh checks do not establish fit or load capacity.
 
 ## Terrain render
 
